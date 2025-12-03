@@ -27,6 +27,10 @@ module Day01
       direction = line[0]
       distance = line[1..-1].to_i
 
+      if line == 'R48'
+        puts "toto"
+      end
+
       if direction == 'R'
         distance_to_zero = 100 - current_distance
         if distance >= distance_to_zero
